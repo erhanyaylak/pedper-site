@@ -804,7 +804,7 @@ write('policies.html', 'Policies — PedPer Publishing',
       'Open access, ethics, peer review and editorial policies of PedPer Publishing and Pedagogical Perspective, aligned with COPE.', policies)
 
 # ================================================================ CONTACT
-MAP_Q = 'Ordu Üniversitesi Eğitim Fakültesi, Cumhuriyet Yerleşkesi, Altınordu, Ordu'
+MAP_Q = 'Giresun Teknopark, Giresun'
 MAP_EMBED = 'https://www.google.com/maps?q=' + urllib.parse.quote(MAP_Q) + '&z=16&output=embed'
 MAP_LINK = 'https://www.google.com/maps/search/?api=1&query=' + urllib.parse.quote(MAP_Q)
 contact = f'''<section class="c-head">
@@ -822,7 +822,7 @@ contact = f'''<section class="c-head">
         <div><dt>Email</dt><dd><a href="mailto:info@pedagogicalperspective.com">info@pedagogicalperspective.com</a></dd></div>
         <div><dt>Editorial office</dt><dd><a href="mailto:editor@pedagogicalperspective.com">editor@pedagogicalperspective.com</a></dd></div>
         <div><dt>Phone</dt><dd><a href="tel:+904545022829">+90 454 502 28 29</a></dd></div>
-        <div><dt>Address</dt><dd>Ordu University, Faculty of Education<br>Cumhuriyet Campus, Altınordu, Ordu, Türkiye</dd></div>
+        <div><dt>Address</dt><dd>Scitera Information Technologies Ltd.<br>Giresun Technology Development Zone, Office Z12<br>Giresun, Türkiye</dd></div>
       </dl>
       <div class="map" id="map">
         <a class="map-open" href="{MAP_LINK}" target="_blank" rel="noopener">Open in Maps ↗</a>
@@ -881,7 +881,7 @@ function loadMap(){{
   var m=document.getElementById('map');
   var f=document.createElement('iframe');
   f.src={json.dumps(MAP_EMBED)};
-  f.title='Map: Ordu University, Faculty of Education';
+  f.title='Map: Giresun Technology Development Zone';
   f.loading='lazy'; f.referrerPolicy='no-referrer-when-downgrade'; f.allowFullscreen=true;
   m.querySelector('.map-consent').remove(); m.appendChild(f); m.classList.add('on');
 }}
