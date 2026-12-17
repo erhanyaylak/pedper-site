@@ -1,8 +1,0 @@
-{
-  "version": 3,
-  "sources": ["../worker/index.js"],
-  "sourceRoot": "./wout",
-  "sourcesContent": ["// www.pedper.com \u2192 pedper.com kal\u0131c\u0131 (301) y\u00F6nlendirmesi.\n// Di\u011Fer t\u00FCm istekler docs/ klas\u00F6r\u00FCndeki statik siteye gider.\nexport default {\n  async fetch(request, env) {\n    const url = new URL(request.url);\n    if (url.hostname === \"www.pedper.com\") {\n      url.hostname = \"pedper.com\";\n      return Response.redirect(url.toString(), 301);\n    }\n    return env.ASSETS.fetch(request);\n  },\n};\n"],
-  "mappings": ";AAEA,IAAO,gBAAQ;AAAA,EACb,MAAM,MAAM,SAAS,KAAK;AACxB,UAAM,MAAM,IAAI,IAAI,QAAQ,GAAG;AAC/B,QAAI,IAAI,aAAa,kBAAkB;AACrC,UAAI,WAAW;AACf,aAAO,SAAS,SAAS,IAAI,SAAS,GAAG,GAAG;AAAA,IAC9C;AACA,WAAO,IAAI,OAAO,MAAM,OAAO;AAAA,EACjC;AACF;",
-  "names": []
-}
