@@ -22,7 +22,7 @@ python3 src/build_site.py      # docs/ klasörünü üretir
 
 ## Yayın
 
-Site Cloudflare Workers üzerinde yayınlanır (`wrangler.jsonc`, statik dosyalar `docs/` klasöründen). `main` dalına yapılan her gönderim siteyi otomatik olarak yeniden yayınlar.
+Site Cloudflare Workers üzerinde yayınlanır (`wrangler.jsonc`, statik dosyalar `docs/` klasöründen). `main` dalına yapılan her gönderim siteyi otomatik olarak yeniden yayınlar. `worker/index.js`, `www.pedper.com` isteklerini kalıcı (301) yönlendirmeyle `pedper.com` adresine gönderir.
 
 ## Sayfalar
 
