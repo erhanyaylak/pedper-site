@@ -217,7 +217,7 @@ FOOTER = f'''
     <div class="foot-main">
       <div>
         <a href="index.html" class="home" aria-label="PedPer Publishing home"><img class="logo" src="{A}pedper-logo-yatay-beyaz.svg" alt="PedPer Publishing" width="210" height="70"></a>
-        <p>Diamond open-access academic publishing in education. Operated by Scitera Information Technologies Ltd., Giresun, Türkiye.</p>
+        <p>Diamond open-access academic publishing in education. PedPer Publishing is a brand of Scitera Information Technologies Ltd., Giresun, Türkiye.</p>
       </div>
       <div>
         <h4>Publisher</h4>
@@ -270,7 +270,7 @@ CTA = f'''<section class="sub-sec" style="padding-top:0">
 '''
 
 ORG_LD = '''<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"PedPer Publishing","url":"https://pedper.com/","logo":"https://pedper.com/assets/pedper-logo-yatay-renkli.svg","email":"info@pedagogicalperspective.com","telephone":"+90 454 502 28 29","address":{"@type":"PostalAddress","streetAddress":"Giresun Technology Development Zone, 2nd Organized Industrial Zone, 4th Street, Building No. 5, Office Z12","addressLocality":"Giresun","addressCountry":"TR"},"publishingPrinciples":"https://pedper.com/policies.html","parentOrganization":{"@type":"Organization","name":"Scitera Information Technologies Ltd.","url":"https://scitera.net/"}}
+{"@context":"https://schema.org","@type":"Organization","name":"PedPer Publishing","url":"https://pedper.com/","logo":"https://pedper.com/assets/pedper-logo-yatay-renkli.svg","email":"info@pedagogicalperspective.com","telephone":"+90 454 502 28 29","address":{"@type":"PostalAddress","streetAddress":"Pazarsuyu Village, 2nd Organized Industrial Zone, 4th Street, Building No. 5, Giresun Technology Development Zone, Ground Floor, Office Z12","addressLocality":"Giresun","addressCountry":"TR"},"publishingPrinciples":"https://pedper.com/policies.html","parentOrganization":{"@type":"Organization","name":"Scitera Information Technologies Ltd.","url":"https://scitera.net/"}}
 </script>
 '''
 
@@ -301,9 +301,9 @@ home = f'''<section class="hero">
       <div class="stat"><b>2022</b><span>Founded</span></div>
       <div class="stat"><b>12</b><span>Issues published</span></div>
       <div class="stat"><b>€0</b><span>APCs &amp; fees</span></div>
-      <div class="stat"><b>10</b><span>Indexes &amp; databases</span></div>
+      <div class="stat"><b>127</b><span>Articles published</span></div>
     </div>
-    <p class="stats-note">Pedagogical Perspective · uninterrupted biannual publication since 2022, including two conference special issues</p>
+    <p class="stats-note">Pedagogical Perspective · two regular issues every year since 2022, plus two conference special issues</p>
   </div>
 </div>
 
@@ -312,13 +312,13 @@ home = f'''<section class="hero">
     <div class="sec-head">
       {label('01', 'About us')}
       <h2>Publishing that serves education research</h2>
-      <p class="lead">PedPer Publishing is a Türkiye-based, scholar-led academic publisher dedicated to education, operated by Scitera Information Technologies Ltd. We publish diamond open-access journals that welcome diverse disciplinary, theoretical and methodological perspectives, and we hold every title to transparent editorial and ethical standards guided by COPE.</p>
+      <p class="lead">PedPer Publishing, a brand of Scitera Information Technologies Ltd., is a Türkiye-based academic publisher dedicated to education. We publish diamond open-access journals that welcome diverse disciplinary, theoretical and methodological perspectives, and we hold every title to transparent editorial and ethical standards guided by COPE.</p>
     </div>
     <div class="traits">
       <div class="trait"><div class="ic">{IC['book']}</div><h3>Diamond open access</h3><p>Free to read and free to publish: no APCs, no submission fees. Content is licensed under CC BY 4.0 and authors retain copyright.</p></div>
       <div class="trait"><div class="ic">{IC['shield']}</div><h3>Rigorous review</h3><p>Double-blind peer review by at least two independent reviewers, with iThenticate similarity screening for every submission.</p></div>
       <div class="trait"><div class="ic">{IC['scale']}</div><h3>Editorial independence</h3><p>Publisher and Editor-in-Chief roles are held by different people. The publisher cannot influence or override editorial decisions.</p></div>
-      <div class="trait"><div class="ic">{IC['globe']}</div><h3>International reach</h3><p>An editorial board from more than 25 countries; every article receives a Crossref DOI and is preserved in LOCKSS and CLOCKSS.</p></div>
+      <div class="trait"><div class="ic">{IC['globe']}</div><h3>International reach</h3><p>An editorial team of nearly 50 scholars from 23 countries; every article receives a Crossref DOI and openly harvestable metadata.</p></div>
     </div>
     <div class="more"><a class="link" href="about.html">More about PedPer Publishing →</a></div>
   </div>
@@ -351,7 +351,7 @@ home = f'''<section class="hero">
           <div><dt>Editor-in-Chief</dt><dd>Emrah Akman, Ordu University</dd></div>
           <div><dt>Current issue</dt><dd><a href="{J}issue/view/13" rel="noopener">Vol. 5 No. 2 (2026)</a> · 13 articles from 7 countries</dd></div>
         </dl>
-        <div class="indexed"><span>Indexed in</span>ERIH PLUS · EBSCO Education Source · H. W. Wilson Education Full Text · Index Copernicus · MIAR · Türk Eğitim İndeksi · Google Scholar · Crossref</div>
+        <div class="indexed"><span>Indexed in</span>ERIH PLUS · H. W. Wilson Education Full Text · EBSCO databases (Education Source, Academic Search, CEEAS, Türkiye Studies Source) · Türk Eğitim İndeksi · MIAR · Google Scholar · Crossref · OpenAlex · Dimensions · ROAD · Ulrichsweb</div>
         <div class="btns" style="margin-top:26px">
           <a class="btn btn-primary" href="journals.html">Journal details →</a>
           <a class="btn btn-outline" href="https://pedagogicalperspective.com" rel="noopener">Visit the journal</a>
@@ -367,19 +367,19 @@ home = f'''<section class="hero">
     <div class="sec-head">
       {label('03', 'Publishing principles')}
       <h2>Policies</h2>
-      <p class="lead">These publisher-level principles apply to every PedPer journal. See all 27 policies, grouped by topic, on our policies page.</p>
+      <p class="lead">These publisher-level principles apply to every PedPer journal. See all of our policies, grouped by topic, on the policies page.</p>
     </div>
     <div class="pol-grid">
       <a class="pol" href="policies.html#access"><div class="ic">{IC['lock']}</div><h3>Open access &amp; copyright</h3><p>Immediate diamond open access under CC BY 4.0. Authors retain copyright; no copyright transfer is required.</p></a>
       <a class="pol" href="policies.html#ethics"><div class="ic">{IC['scale']}</div><h3>Publication ethics</h3><p>Our journals follow COPE guidelines in handling misconduct, conflicts of interest and authorship disputes.</p></a>
-      <a class="pol" href="policies.html#review"><div class="ic">{IC['eye']}</div><h3>Peer review</h3><p>Double-blind review by at least two independent reviewers, with decisions based solely on scholarly merit.</p></a>
+      <a class="pol" href="policies.html#editorial"><div class="ic">{IC['eye']}</div><h3>Peer review</h3><p>Double-blind review by at least two independent reviewers, with decisions based solely on scholarly merit.</p></a>
       <a class="pol" href="policies.html#ethics"><div class="ic">{IC['spark']}</div><h3>Generative AI</h3><p>AI tools cannot be listed as authors. Permitted AI use must be disclosed by authors, reviewers and editors.</p></a>
-      <a class="pol" href="policies.html#review"><div class="ic">{IC['undo']}</div><h3>Corrections &amp; retractions</h3><p>Errors are corrected openly. Retractions and expressions of concern follow COPE retraction guidelines.</p></a>
-      <a class="pol" href="policies.html#review"><div class="ic">{IC['mail']}</div><h3>Complaints &amp; appeals</h3><p>Authors may appeal editorial decisions. Complaints are handled fairly, confidentially and transparently.</p></a>
+      <a class="pol" href="policies.html#ethics"><div class="ic">{IC['undo']}</div><h3>Corrections &amp; retractions</h3><p>Errors are corrected openly. Retractions and expressions of concern follow COPE retraction guidelines.</p></a>
+      <a class="pol" href="policies.html#ethics"><div class="ic">{IC['mail']}</div><h3>Complaints &amp; appeals</h3><p>Authors may appeal an editorial decision within 30 days. Complaints are handled fairly, confidentially and transparently.</p></a>
     </div>
     <div class="commit">
-      <div><span>Signatory to</span>Ethical Research Involving Children (ERIC) · DORA · UN SDG Publishers Compact</div>
-      <div><span>Preserved in</span>LOCKSS · CLOCKSS · PKP Preservation Network</div>
+      <div><span>International commitments</span>ERIC Charter signatory · Endorses DORA principles · Applied to join the UN SDG Publishers Compact</div>
+      <div><span>Preservation &amp; identifiers</span>Crossref DOIs · PKP Preservation Network (deposits being activated) · LOCKSS manifest</div>
     </div>
   </div>
 </section>
@@ -403,11 +403,11 @@ home = f'''<section class="hero">
 </section>
 '''
 write('index.html', 'PedPer Publishing — Diamond open-access publishing in education',
-      'PedPer Publishing is a diamond open-access academic publisher in education. Publisher of Pedagogical Perspective (eISSN 2822-4841).', home, ORG_LD)
+      'PedPer Publishing, a brand of Scitera Information Technologies Ltd., is a diamond open-access academic publisher in education and the publisher of Pedagogical Perspective (eISSN 2822-4841).', home, ORG_LD)
 
 # ================================================================ ABOUT
 about = page_hero('About', 'About PedPer Publishing',
-    'A Türkiye-based, scholar-led academic publisher dedicated to education — committed to transparent, ethical and inclusive scholarly publishing.') + f'''
+    'A Türkiye-based academic publisher dedicated to education — committed to transparent, ethical and inclusive scholarly publishing.') + f'''
 <section class="sub-sec">
   <div class="wrap two">
     <div>
@@ -416,7 +416,8 @@ about = page_hero('About', 'About PedPer Publishing',
     </div>
     <div class="prose">
       <p>PedPer Publishing publishes <strong>Pedagogical Perspective</strong> (eISSN 2822-4841), an international, peer-reviewed journal in education founded in 2022. Our aim is to disseminate rigorous educational research to a global readership, free of charge for both readers and authors.</p>
-      <p>PedPer Publishing is operated by <strong>Scitera Information Technologies Ltd.</strong>, based in the Giresun Technology Development Zone, Türkiye, and is part of the Scitera family of academic tools and services.</p>
+      <p>PedPer Publishing is a brand of <strong>Scitera Information Technologies Ltd.</strong>, based in the Giresun Technology Development Zone, Türkiye, and is part of the Scitera family of academic tools and services. The publisher owns the journal title and is responsible for its administration, technical infrastructure and finances; editorial management is the responsibility of the Editor-in-Chief and the editorial board.</p>
+      <p><strong>Revenue and funding.</strong> The journal has no revenue: it charges no fees, sells no subscriptions, carries no paid advertising, has no sponsorship and does not license its content to third parties, including for the training of artificial intelligence systems. All operating costs are met by the publisher from its own resources, so funding has no bearing on editorial decisions.</p>
       <p>Our editorial and publishing practices are guided by the <strong>Committee on Publication Ethics (COPE)</strong>, and every policy is publicly documented.</p>
     </div>
   </div>
@@ -430,7 +431,7 @@ about = page_hero('About', 'About PedPer Publishing',
       {card('book', 'Diamond open access', 'All content is immediately and permanently free to read. No APCs, submission, review, page or colour charges.')}
       {card('shield', 'Rigorous review', 'Double-blind peer review by at least two independent reviewers, guided by COPE’s ethical guidelines.')}
       {card('scale', 'Editorial independence', 'A documented separation between publisher and Editor-in-Chief protects editorial decisions.')}
-      {card('free', 'Non-commercial', 'Our journals accept no advertising and no commercial sponsorship that could influence editorial decisions.')}
+      {card('free', 'No commercial influence', 'No advertising, no sponsorship and no licensing of content to third parties, including for AI training.')}
     </div>
   </div>
 </section>
@@ -450,8 +451,10 @@ about = page_hero('About', 'About PedPer Publishing',
         <li><strong>Publicly documented.</strong> The structure is published openly for authors, reviewers and indexing bodies.</li>
       </ul>
       <div class="people" style="grid-template-columns:1fr 1fr;margin-top:28px">
-        <div class="person"><div class="role">Publisher</div><h3>PedPer Publishing</h3><p>Operated by Scitera Information Technologies Ltd.<br>Giresun, Türkiye</p></div>
+        <div class="person"><div class="role">Publisher</div><h3>PedPer Publishing</h3><p>A brand of Scitera Information Technologies Ltd.<br>Giresun, Türkiye</p></div>
+        <div class="person"><div class="role">Publisher Representative</div><h3>Prof. Dr. Erhan Yaylak</h3><p>Founder, Scitera Information Technologies Ltd. Responsible for administrative, technical, financial and operational functions; takes no part in manuscript evaluation, reviewer selection or editorial decisions.</p></div>
         <div class="person"><div class="role">Editor-in-Chief</div><h3>Emrah Akman</h3><p>Ordu University, Türkiye<br><a href="mailto:editor@pedagogicalperspective.com">editor@pedagogicalperspective.com</a></p></div>
+        <div class="person"><div class="role">Managing Editor</div><h3>Galip Genç</h3><p>Aydın Adnan Menderes University, Türkiye</p></div>
       </div>
     </div>
   </div>
@@ -465,7 +468,7 @@ about = page_hero('About', 'About PedPer Publishing',
     <div class="cards">
       {card('server', 'Open Journal Systems', 'Submission, peer review and publishing platform developed by the Public Knowledge Project (PKP).')}
       {card('link', 'Crossref DOIs', 'Every article receives a persistent DOI under the prefix 10.29329, with interoperable metadata.')}
-      {card('archive', 'LOCKSS · CLOCKSS · PKP PN', 'Distributed digital preservation networks secure long-term access to all published content.')}
+      {card('archive', 'PKP Preservation Network', 'The journal is enrolled in PKP PN and automatic deposits are being activated; a LOCKSS manifest is available for participating libraries.')}
       {card('feed', 'OAI-PMH &amp; feeds', 'Metadata is freely harvestable by libraries, aggregators and repositories; RSS and Atom feeds are available.')}
       {card('search', 'iThenticate', 'Plagiarism and similarity screening for every submission before peer review.')}
       {card('pen', 'Paperpal by Editage', 'Complimentary language proofreading for all accepted manuscripts.')}
@@ -478,14 +481,14 @@ about = page_hero('About', 'About PedPer Publishing',
     <div>
       {label('05', 'Track record')}
       <h2>Publication history</h2>
-      <p class="lead">Pedagogical Perspective has kept an uninterrupted biannual schedule since its founding. Consistent, timely publication is a key criterion for international indexing bodies.</p>
+      <p class="lead">Pedagogical Perspective has published two regular issues every year without interruption since its founding: in June and December from 2022 to 2024, and in March and October since 2025. Special issues are numbered “SI” within the volume of their publication year.</p>
     </div>
     <ol class="timeline">
       <li><b>2022 · Volume 1</b><span>Founding year — Issues 1 and 2 (June, December)</span></li>
       <li><b>2023 · Volume 2</b><span>Issues 1 and 2 (June, December)</span></li>
-      <li><b>2024 · Volume 3</b><span>Issues 1 and 2 (March, October) and a special issue from the TSTT 2023 conference</span></li>
-      <li><b>2025 · Volume 4</b><span>Issues 1 and 2 (March, October), indexed in ERIH PLUS, and a special issue from the TSTT 2025 conference</span></li>
-      <li class="now"><b>2026 · Volume 5</b><span>Issue 1 (March) and Issue 2 — 13 articles from 7 countries</span></li>
+      <li><b>2024 · Volume 3</b><span>Issues 1 and 2 (June, December); Special Issue: TSTT 2023 (March 2024)</span></li>
+      <li><b>2025 · Volume 4</b><span>Issues 1 and 2 (March, October); Special Issue: TSTT 2025 (December); indexed in ERIH PLUS (June 2025)</span></li>
+      <li class="now"><b>2026 · Volume 5</b><span>Issues 1 and 2 (March, October) — the October issue brings 13 articles from 7 countries</span></li>
     </ol>
   </div>
 </section>
@@ -493,33 +496,34 @@ about = page_hero('About', 'About PedPer Publishing',
 <section class="sub-sec alt">
   <div class="wrap">
     {label('06', 'Commitments')}
-    <h2>Signatory to international initiatives</h2>
+    <h2>International commitments</h2>
+    <p class="lead">The current status of each commitment, as stated by the journal.</p>
     <div class="cards">
-      {card('child', 'Ethical Research Involving Children', 'Commitment to protecting the rights, welfare and safety of children in research — central for an education journal.', J + 'ethicalchildren')}
-      {card('target', 'DORA', 'The San Francisco Declaration on Research Assessment: fair, content-based evaluation rather than journal-based metrics.', J + 'decresassess')}
-      {card('leaf', 'UN SDG Publishers Compact', 'Promoting the Sustainable Development Goals through publishing — especially SDG 4, Quality Education.', J + 'sustainabledevgoals')}
+      {card('child', 'ERIC Charter — signatory', 'Pedagogical Perspective is a signatory to the Ethical Research Involving Children Charter, protecting the rights, welfare and safety of children in research.', J + 'ethicalchildren')}
+      {card('target', 'DORA — endorses the principles', 'The journal endorses the San Francisco Declaration on Research Assessment: fair, content-based evaluation rather than journal-based metrics.', J + 'decresassess')}
+      {card('leaf', 'UN SDG Publishers Compact — applied', 'PedPer Publishing has applied to join the Compact; the journal supports the Sustainable Development Goals, especially SDG 4, Quality Education.', J + 'sustainabledevgoals')}
     </div>
   </div>
 </section>
 ''' + CTA
 write('about.html', 'About us — PedPer Publishing',
-      'PedPer Publishing is a Türkiye-based, scholar-led, diamond open-access publisher in education, operated by Scitera Information Technologies Ltd.', about)
+      'PedPer Publishing is a Türkiye-based, diamond open-access publisher in education and a brand of Scitera Information Technologies Ltd.', about)
 
 # ================================================================ JOURNALS
-issues = [('13', 'Vol. 5 No. 2 (2026)', 'Pedagogical Perspective', 'Current'),
-          (None, 'Vol. 5 No. 1 (2026)', 'March 2026', None),
-          (None, 'Vol. 4 No. 3 (2025)', 'Special issue · TSTT 2025: Advancing Teacher Training in the Digital Age', 'Special'),
-          (None, 'Vol. 4 No. 2 (2025)', 'October 2025', None),
-          (None, 'Vol. 4 No. 1 (2025)', 'March 2025', None),
-          (None, 'Vol. 3 No. 3 (2024)', 'Special issue · TSTT 2023: Rethinking How We Train Teachers of Tomorrow', 'Special')]
-iss_html = ''.join(
-    f'<li><a href="{J}issue/view/{i}" rel="noopener"><span><b>{v}</b><small>{d}</small></span>{f"<span class=\"tag on\">{t}</span>" if t else ""}</a></li>' if i else
-    f'<li><a href="{J}issue/archive" rel="noopener"><span><b>{v}</b><small>{d}</small></span>{f"<span class=\"tag\">{t}</span>" if t else ""}</a></li>'
-    for i, v, d, t in issues)
+issues = [('13', 'Vol. 5 No. 2 (2026)', 'October 2026', 'Current'),
+          ('12', 'Vol. 5 No. 1 (2026)', 'March 2026', None),
+          ('10', 'Vol. 4 No. SI (2025)', 'Special Issue: TSTT 2025 – Advancing Teacher Training in the Digital Age · December 2025', 'Special'),
+          ('9', 'Vol. 4 No. 2 (2025)', 'October 2025', None),
+          ('8', 'Vol. 4 No. 1 (2025)', 'March 2025', None),
+          ('6', 'Vol. 3 No. SI (2024)', 'Special Issue: TSTT 2023 – Rethinking How We Train Teachers of Tomorrow · March 2024', 'Special')]
+def _iss(i, v, d, t):
+    tag = f'<span class="tag{" on" if t == "Current" else ""}">{t}</span>' if t else ''
+    return f'<li><a href="{J}issue/view/{i}" rel="noopener"><span><b>{v}</b><small>{d}</small></span>{tag}</a></li>'
+iss_html = ''.join(_iss(*x) for x in issues)
 sections = ['Educational Technology, AI &amp; Digital Learning', 'Teacher Education &amp; Professional Development', 'Language Education &amp; Applied Linguistics',
             'Early Childhood Education', 'Inclusive Education, Special Education &amp; Counseling', 'Social Studies, Citizenship &amp; Comparative Education',
             'STEM, Science &amp; Mathematics Education', 'Assessment, Measurement &amp; Evaluation', 'Learning Sciences', 'Research Methods &amp; Methodology',
-            'Curriculum Design', 'Educational Policy', 'Higher Education Pedagogy', 'Multicultural &amp; Intercultural Education',
+            'Curriculum Design', 'Higher Education Pedagogy', 'Multicultural &amp; Intercultural Education',
             'Educational Psychology &amp; Well-being', 'General Education Research']
 journals = page_hero('Journals', 'Pedagogical Perspective',
     'An international, diamond open-access journal publishing English-language research and review articles in education since 2022.') + f'''
@@ -556,14 +560,16 @@ journals = page_hero('Journals', 'Pedagogical Perspective',
       <tr><th>Online ISSN</th><td>2822-4841</td></tr>
       <tr><th>DOI prefix</th><td>10.29329 (Crossref)</td></tr>
       <tr><th>Founded</th><td>2022</td></tr>
-      <tr><th>Frequency</th><td>Biannual — March and October, plus thematic issues</td></tr>
+      <tr><th>Frequency</th><td>Biannual — March and October (since 2025; June and December 2022–2024), plus up to one thematic issue a year</td></tr>
       <tr><th>Language</th><td>English only (British or American, used consistently)</td></tr>
       <tr><th>Peer review</th><td>Double-blind, at least two independent reviewers</td></tr>
       <tr><th>Access model</th><td>Diamond open access — no fees for authors or readers</td></tr>
       <tr><th>Licence &amp; copyright</th><td>CC BY 4.0 · authors retain copyright</td></tr>
-      <tr><th>Preservation</th><td>LOCKSS, CLOCKSS, PKP Preservation Network</td></tr>
+      <tr><th>Publisher</th><td>PedPer Publishing, a brand of Scitera Information Technologies Ltd. (Giresun, Türkiye)</td></tr>
+      <tr><th>Digital preservation</th><td>PKP Preservation Network (deposits being activated); LOCKSS manifest</td></tr>
       <tr><th>Platform</th><td>Open Journal Systems (OJS)</td></tr>
       <tr><th>Editor-in-Chief</th><td>Emrah Akman, Ordu University, Türkiye</td></tr>
+      <tr><th>Managing Editor</th><td>Galip Genç, Aydın Adnan Menderes University, Türkiye</td></tr>
     </table>
   </div>
 </section>
@@ -573,17 +579,21 @@ journals = page_hero('Journals', 'Pedagogical Perspective',
     <div>
       {label('02', 'Aims &amp; scope')}
       <h2>What we publish</h2>
-      <p class="lead">Contemporary scholarship in education — particularly teacher education, curriculum and instruction, learning sciences, social studies education and educational technologies. Submissions with strong methodological grounding, interdisciplinary relevance and international significance are particularly encouraged.</p>
+      <p class="lead">Contemporary scholarship in education — particularly teaching and learning, curriculum and instruction, teacher education, assessment, the learning sciences and educational technology. Submissions with strong methodological grounding, interdisciplinary relevance and international significance are particularly encouraged.</p>
     </div>
     <div>
       <ul class="checks">
-        <li>Teacher education and professional development</li>
-        <li>Curriculum design, instructional strategies and learning environments</li>
-        <li>Educational technologies, AI in education, digital literacy and digital competencies</li>
-        <li>Social studies, citizenship education and global competencies</li>
-        <li>Learning sciences; cognitive and affective learning processes</li>
+        <li>Teaching and learning; pedagogy and instructional design</li>
+        <li>Curriculum and instruction; curriculum design and learning environments</li>
+        <li>Teacher education and professional development; mentoring</li>
         <li>Assessment, measurement and educational evaluation</li>
-        <li>Inclusive, equitable and multicultural education</li>
+        <li>Educational psychology and the learning sciences; cognitive and affective learning processes</li>
+        <li>Educational technology, AI in education, online/blended learning, and digital literacy and competencies</li>
+        <li>Inclusive, special and multicultural education; equity and diversity in learning</li>
+        <li>Early childhood, primary, secondary and higher education; adult and lifelong learning</li>
+        <li>Subject-matter education — social studies, history and geography, mathematics, science and STEM, language and literacy, arts, physical education, and citizenship, values and global-competence education</li>
+        <li>Guidance and counselling, educational leadership and educational policy — where the focus is on teaching and learning</li>
+        <li>Sociology, philosophy and history of education — where the focus is on teaching and learning</li>
         <li>Interdisciplinary, comparative and international perspectives on education</li>
       </ul>
       <div class="eyebrow" style="margin-top:28px">Outside editorial scope</div>
@@ -591,6 +601,8 @@ journals = page_hero('Journals', 'Pedagogical Perspective',
         <li>Manuscripts unrelated to education, pedagogy, teaching and learning, or educational policy and practice</li>
         <li>Purely descriptive reports without a clear research problem, method and scholarly contribution</li>
         <li>Non-scholarly opinion pieces without academic grounding or evidence</li>
+        <li>Studies involving human participants, animals or sensitive data without required ethics approval</li>
+        <li>Submissions that do not meet the journal’s basic requirements for academic writing and ethical standards</li>
       </ul>
     </div>
   </div>
@@ -600,13 +612,15 @@ journals = page_hero('Journals', 'Pedagogical Perspective',
   <div class="wrap">
     {label('03', 'Article types')}
     <h2>Sections &amp; word limits</h2>
-    <p class="lead">All sections, including Vision Papers, go through double-blind peer review. Editorials are published by invitation for thematic issues. Abstracts are 250–300 words.</p>
+    <p class="lead">All sections, including Vision Papers, go through double-blind peer review by at least two independent reviewers. Abstracts are 150–300 words; word limits apply to the main text and exclude the abstract, references, tables and figures.</p>
     <table class="spec">
       <thead><tr><th>Section</th><th>Scope</th><th>Main text</th></tr></thead>
       <tr><td><b>Research Articles</b></td><td>Original empirical studies — qualitative, quantitative, mixed-methods, experimental, design-based, methodological</td><td>6,000–10,000 words</td></tr>
       <tr><td><b>Review Articles</b></td><td>Systematic reviews, meta-analyses, scoping reviews, critical and integrative reviews</td><td>7,000–12,000 words</td></tr>
-      <tr><td><b>Analysis / Case-Based</b></td><td>Case studies, practice-based investigations, policy analyses, context-specific qualitative studies</td><td>5,000–8,000 words</td></tr>
-      <tr><td><b>Vision Papers</b></td><td>Forward-looking conceptual, theoretical or reflective contributions</td><td>4,000–7,000 words</td></tr>
+      <tr><td><b>Conceptual Articles</b></td><td>Theory-building and conceptual studies that develop, critique or integrate theoretical frameworks through sustained argumentation</td><td>6,000–8,000 words</td></tr>
+      <tr><td><b>Analysis / Case-Based</b></td><td>Case studies, action research, practice-based investigations, policy analyses, context-specific qualitative studies</td><td>5,000–8,000 words</td></tr>
+      <tr><td><b>Vision Papers</b></td><td>Shorter forward-looking perspectives on emerging challenges and future directions in education</td><td>4,000–7,000 words</td></tr>
+      <tr><td><b>Editorials</b> (by invitation)</td><td>Thematic issue introductions by guest editors; reviewed by the Editor-in-Chief</td><td>1,500–3,000 words</td></tr>
     </table>
   </div>
 </section>
@@ -615,12 +629,12 @@ journals = page_hero('Journals', 'Pedagogical Perspective',
   <div class="wrap">
     {label('04', 'Editorial team')}
     <h2>An international editorial board</h2>
-    <p class="lead">Led by Editor-in-Chief Emrah Akman (Ordu University), the editorial board and Scientific Advisory Board bring together more than 60 scholars from over 25 countries, organised in subject sections.</p>
+    <p class="lead">Led by Editor-in-Chief Emrah Akman (Ordu University) and Managing Editor Galip Genç (Aydın Adnan Menderes University), the editorial board and the Scientific Advisory Board bring together scholars from 23 countries, organised by field. Field editors handle manuscripts in their areas of expertise.</p>
     <div class="kpis">
-      <div class="kpi"><b>40+</b><span>Editorial board members</span></div>
-      <div class="kpi"><b>25</b><span>Scientific advisors</span></div>
-      <div class="kpi"><b>25+</b><span>Countries represented</span></div>
-      <div class="kpi"><b>16</b><span>Subject sections</span></div>
+      <div class="kpi"><b>28</b><span>Editorial board members</span></div>
+      <div class="kpi"><b>17</b><span>Scientific advisors</span></div>
+      <div class="kpi"><b>23</b><span>Countries represented</span></div>
+      <div class="kpi"><b>15</b><span>Editorial board fields</span></div>
     </div>
     <div class="chips lav">{''.join(f'<span>{s}</span>' for s in sections)}</div>
     <div class="more"><a class="link" href="{J}about/editorialTeam" rel="noopener">View the full editorial team →</a></div>
@@ -631,11 +645,13 @@ journals = page_hero('Journals', 'Pedagogical Perspective',
   <div class="wrap">
     {label('05', 'Abstracting &amp; indexing')}
     <h2>Where PedPer is indexed</h2>
+    <p class="lead">As listed on the journal’s Indexes page, which is the authoritative and current record of PedPer’s indexing status.</p>
     <div class="cards">
-      <div class="card"><div class="eyebrow">Selective databases</div><div class="chips"><span>ERIH PLUS</span><span>EBSCO Education Source</span><span>EBSCO Education Source Ultimate</span><span>H. W. Wilson Education Full Text</span><span>Index Copernicus</span></div></div>
-      <div class="card"><div class="eyebrow">Discovery &amp; directories</div><div class="chips"><span>Crossref</span><span>Google Scholar</span><span>Ulrich’s Periodicals Directory</span><span>MIAR</span><span>Türk Eğitim İndeksi</span></div></div>
-      <div class="card"><div class="eyebrow">Metadata &amp; archiving</div><div class="chips"><span>OAI-PMH</span><span>LOCKSS</span><span>CLOCKSS</span><span>PKP PN</span><span>RSS / Atom</span></div></div>
+      <div class="card"><div class="eyebrow">Indexes &amp; databases</div><div class="chips"><span>H. W. Wilson Education Full Text (from Vol. 1, No. 1, 2022)</span><span>EBSCO Education Source</span><span>EBSCO Academic Search</span><span>Central &amp; Eastern European Academic Source (CEEAS)</span><span>Türkiye Studies Source</span><span>ERIH PLUS (since 10.06.2025)</span><span>Türk Eğitim İndeksi (since 02.01.2023)</span><span>MIAR</span></div></div>
+      <div class="card"><div class="eyebrow">Discovery, DOI &amp; directories</div><div class="chips"><span>Google Scholar</span><span>Crossref (DOI prefix 10.29329)</span><span>OpenAlex</span><span>Dimensions</span><span>ROAD</span><span>Ulrichsweb</span></div></div>
+      <div class="card"><div class="eyebrow">Metadata &amp; preservation</div><div class="chips"><span>OAI-PMH</span><span>RSS / Atom</span><span>PKP PN (deposits being activated)</span><span>LOCKSS manifest</span></div></div>
     </div>
+    <div class="more"><a class="link" href="{J}indexes" rel="noopener">View the journal’s Indexes page →</a></div>
   </div>
 </section>
 
@@ -646,7 +662,7 @@ journals = page_hero('Journals', 'Pedagogical Perspective',
         {label('06', 'Issues')}
         <h2>Current &amp; recent issues</h2>
       </div>
-      <p class="lead" style="margin-top:0">The current issue presents 13 articles from China, Ethiopia, Nepal, Norway, Türkiye, the United States and Zambia, from early childhood to higher education.</p>
+      <p class="lead" style="margin-top:0">The current issue (October 2026) presents 13 articles — 10 research articles, one review article and two conceptual articles — by scholars from China, Ethiopia, Nepal, Norway, Türkiye, the United States and Zambia.</p>
     </div>
     <ul class="issues">{iss_html}</ul>
     <div class="more"><a class="link" href="{J}issue/archive" rel="noopener">Browse the full archive →</a></div>
@@ -655,13 +671,13 @@ journals = page_hero('Journals', 'Pedagogical Perspective',
 
 <section class="sub-sec" style="padding-top:0">
   <div class="wrap">
-    <div class="soon" style="margin-top:0"><div class="plus">+</div><div><strong>Call for papers.</strong> Special issue “Curriculum Theory and Contemporary Educational Imaginaries: Posthuman Perspectives”. <a href="{J}announcement" rel="noopener">See announcements</a>.</div></div>
+    <div class="soon" style="margin-top:0"><div class="plus">+</div><div><strong>Call for proposals: thematic issue, December 2027.</strong> Researchers and research groups may propose a theme and a guest editor team for Vol. 6 (Special Issue). Proposal deadline: 31 March 2027. <a href="{J}announcement/view/20" rel="noopener">Read the call</a>.</div></div>
     <div class="soon"><div class="plus">+</div><div><strong>More titles coming.</strong> PedPer Publishing is preparing new journals in education and the social sciences. <a href="contact.html">Propose a journal</a>.</div></div>
   </div>
 </section>
 ''' + CTA
 write('journals.html', 'Journals — Pedagogical Perspective | PedPer Publishing',
-      'Pedagogical Perspective (eISSN 2822-4841): aims and scope, article types, editorial board, indexing and issues.', journals)
+      'Pedagogical Perspective (eISSN 2822-4841): aims and scope, article types, editorial team, indexing and issues.', journals)
 
 # ================================================================ AUTHORS
 authors = page_hero('For Authors', 'For authors',
@@ -673,7 +689,7 @@ authors = page_hero('For Authors', 'For authors',
     <div class="cards c4">
       {card('free', 'No fees at any stage', 'No APCs, submission, review, page or colour charges. Readers never pay either.')}
       {card('pen', 'Free language proofreading', 'Accepted manuscripts receive complimentary proofreading via Paperpal by Editage.')}
-      {card('link', 'DOI &amp; indexing', 'Crossref DOI for every article and inclusion in ERIH PLUS, EBSCO and more.')}
+      {card('link', 'DOI &amp; indexing', 'Crossref DOI for every article and inclusion in ERIH PLUS, H. W. Wilson, EBSCO databases and more.')}
       {card('lock', 'You keep copyright', 'Published under CC BY 4.0 with no copyright transfer and no embargo on any version.')}
     </div>
   </div>
@@ -685,10 +701,10 @@ authors = page_hero('For Authors', 'For authors',
     <h2>From submission to decision</h2>
     <p class="lead">A transparent, double-blind process with published target times. Author and reviewer identities remain confidential throughout.</p>
     <ol class="steps">
-      <li><b>Technical check &amp; initial screening</b><em>≤ 3 business days</em><p>Scope, originality and ethics are assessed; out-of-scope manuscripts may be desk-rejected.</p></li>
+      <li><b>Technical check &amp; initial screening</b><em>target ≤ 7 days</em><p>Scope, originality and ethics are assessed; out-of-scope manuscripts may be desk-rejected.</p></li>
       <li><b>Similarity screening</b><em>iThenticate</em><p>All submissions are checked for plagiarism and text recycling before review.</p></li>
-      <li><b>External double-blind review</b><em>target ≤ 4 weeks</em><p>A Section Editor invites at least two independent reviewers.</p></li>
-      <li><b>Decision, revision &amp; publication</b><em>15 days for revisions</em><p>The Editor-in-Chief decides; authors receive anonymised reports. Extensions are available on request.</p></li>
+      <li><b>External double-blind review</b><em>target ≤ 4 weeks</em><p>A field editor invites at least two independent reviewers.</p></li>
+      <li><b>Decision, revision &amp; publication</b><em>15 days for revisions</em><p>The Editor-in-Chief decides; authors receive anonymised reports. Extensions can be requested before the deadline.</p></li>
     </ol>
   </div>
 </section>
@@ -703,11 +719,11 @@ authors = page_hero('For Authors', 'For authors',
     </div>
     <div>
       <ul class="checks">
-        <li><strong>Title page</strong> (Word) — author names, affiliations, ORCID IDs, corresponding author, declarations and ethics statement.</li>
+        <li><strong>Title page</strong> (Word) — author names, affiliations, ORCID iDs (mandatory for every author), corresponding author, declarations and ethics statement.</li>
         <li><strong>Blind manuscript</strong> (Word) — all author names, institutional identifiers and the ethics committee name removed.</li>
-        <li><strong>Formatting</strong> — Aptos 11 pt, double-spaced, APA 7 headings and references; abstract of 250–300 words.</li>
+        <li><strong>Formatting</strong> — A4, Aptos 11 pt, double-spaced, APA 7 headings and references; structured abstract of 150–300 words.</li>
         <li><strong>Figures</strong> — embedded in the text and uploaded separately as TIFF, PNG or EPS at 300 DPI or more.</li>
-        <li><strong>Declarations</strong> — a Data Availability Statement, conflicts of interest and disclosure of any generative AI use.</li>
+        <li><strong>Declarations</strong> — conflicts of interest, disclosure of any AI-assisted tools and, for manuscripts that report or analyse data, a Data Availability Statement.</li>
         <li><strong>English only</strong> — British or American spelling, applied consistently.</li>
       </ul>
     </div>
@@ -724,7 +740,7 @@ authors = page_hero('For Authors', 'For authors',
     </div>
     <div class="cards">
       {card('spark', 'Generative AI', 'AI tools cannot be authors. Any permitted use must be disclosed, and authors remain fully accountable.', J + 'generativeaip')}
-      {card('child', 'Research involving children', 'As an ERIC signatory, we require ethical approval, consent and assent for research with participants under 18.', J + 'ethicalchildren')}
+      {card('child', 'Research ethics &amp; informed consent', 'Prospective ethics committee approval, informed consent and, for minors, parental consent with the child’s own assent. PedPer is an ERIC Charter signatory.', J + 'researchethics')}
       {card('doc', 'Authorship &amp; contributorship', 'Every listed author must meet authorship criteria and take public responsibility for the work.', J + 'AuthorshipContributorship')}
     </div>
   </div>
@@ -734,11 +750,12 @@ authors = page_hero('For Authors', 'For authors',
   <div class="wrap">
     {label('05', 'Templates &amp; forms')}
     <h2>Downloads for authors</h2>
-    <div class="cards c4">
+    <div class="cards">
       {card('doc', 'Manuscript template', 'Standard formatting template for the anonymised main document.', J + 'templates')}
       {card('doc', 'Title page form', 'Required separate document with author and declaration details.', J + 'templates')}
-      {card('doc', 'Revision form', 'Point-by-point response for minor or major revision decisions.', J + 'templates')}
-      {card('doc', 'Withdrawal form', 'For authors who need to withdraw a manuscript after submission.', J + 'templates')}
+      {card('doc', 'Ethics declaration form', 'Required only for studies that do not need ethics committee approval.', J + 'templates')}
+      {card('doc', 'Revision response form', 'Point-by-point response for minor or major revision decisions.', J + 'templates')}
+      {card('doc', 'Article withdrawal form', 'For authors who need to withdraw a manuscript.', J + 'templates')}
     </div>
   </div>
 </section>
@@ -749,38 +766,40 @@ write('authors.html', 'For authors — PedPer Publishing',
 
 # ================================================================ POLICIES
 groups = [
- ('access', 'Access &amp; licensing', 'How content is shared, licensed and preserved', [
-   ('Open Access Policy', 'openaccesspolicy', 'All content is freely available immediately on publication, with no subscriptions, paywalls or embargoes, in line with the Budapest Open Access Initiative.'),
-   ('Copyright &amp; Licensing Policy', 'copyrightpolicy', 'Authors retain copyright; articles are published under CC BY 4.0, covering reuse, self-archiving, text and data mining and third-party material.'),
-   ('Article Processing Charges (APCs) / Fees', 'ArticleProcessingCharges', 'No APCs, submission, review, page or colour charges, and no access fees for readers.'),
-   ('Repository Policy', 'RepositoryPolicy', 'Authors are encouraged to deposit any version — preprint, accepted or published — with no embargo.'),
-   ('Archiving &amp; Preservation Policy', 'ArchivingPolicy', 'Long-term preservation through LOCKSS, CLOCKSS and the PKP Preservation Network, with persistent DOIs.')]),
- ('ethics', 'Ethics &amp; integrity', 'Standards for authors, reviewers, editors and the publisher', [
-   ('Publication Ethics &amp; Malpractice', 'publicationethicsmalpractice', 'Responsibilities of all parties in the publication process, aligned with COPE principles and guidelines.'),
-   ('Handling Allegations of Misconduct', 'handling', 'A fair, confidential and evidence-based process using COPE flowcharts to protect the scholarly record.'),
-   ('Conflicts of Interest (COI) Statement', 'conflicts', 'Editors, reviewers, authors and the publisher must disclose any actual, potential or perceived conflicts.'),
-   ('Authorship &amp; Contributorship', 'AuthorshipContributorship', 'Every listed author must meet authorship criteria and take public responsibility for the work.'),
-   ('Plagiarism &amp; Similarity Policy', 'plagiarismpolicy', 'All submissions are screened with iThenticate; plagiarism, text recycling and duplicate submission are not tolerated.'),
-   ('Generative AI Policy', 'generativeaip', 'AI tools cannot be authors; permitted use must be disclosed, with human accountability for all content.'),
-   ('Data Availability Statement Policy', 'dataavailability', 'Every manuscript includes a Data Availability Statement explaining whether and how the data can be accessed.'),
-   ('Ethical Research Involving Children', 'ethicalchildren', 'As an ERIC signatory, the journal sets requirements for ethical conduct and reporting of research with children.')]),
- ('review', 'Peer review &amp; editorial process', 'How manuscripts are handled, decided and corrected', [
-   ('Peer Review Policy', 'peerreviewpolicy', 'Double-blind review by at least two independent reviewers, with published target times for each stage.'),
-   ('Reviewer Guidelines', 'reviewerguidelines', 'Evaluation criteria, confidentiality and ethical responsibilities for reviewers, aligned with COPE.'),
-   ('Editorial Board Governance Policy', 'edgovpolicy', 'Composition, roles, selection criteria, terms of service and accountability of the editorial board.'),
-   ('Section Policy', 'sectionpolicy', 'Four sections — Research, Review, Analysis / Case-Based and Vision Papers — plus invited editorials.'),
-   ('Thematic Issue Policy', 'thematicissuepolicy', 'How thematic issues are proposed, guest-edited and reviewed to the same standard as regular issues.'),
-   ('Late &amp; Multiple Submission Policy', 'latesubpol', 'Manuscripts must be original and not under consideration elsewhere; late submissions are handled transparently.'),
-   ('Language Policy', 'languagepolicy', 'Manuscripts are accepted in English only, in British or American style used consistently.'),
-   ('Corrections, Retractions &amp; Expressions of Concern', 'corrections', 'How the scholarly record is corrected, following COPE retraction guidelines, including withdrawal requests.'),
-   ('Complaints &amp; Appeals Policy', 'complaintsappealspolicy', 'Complaints and appeals against editorial decisions are handled fairly, confidentially and transparently.')]),
- ('commitments', 'Commitments', 'International initiatives we have signed', [
-   ('Declaration on Research Assessment (DORA)', 'decresassess', 'Fair, transparent and content-based research assessment instead of journal-based metrics.'),
-   ('UN SDG Publishers Compact', 'sustainabledevgoals', 'Advancing the 2030 Sustainable Development Goals through publishing, especially SDG 4 — Quality Education.')]),
+ ('access', 'Access, licensing &amp; fees', 'How content is shared, licensed and preserved', [
+   ('Open Access Policy', 'openaccesspolicy', 'All content is free to read immediately on publication under a Diamond Open Access model.'),
+   ('Copyright &amp; Licensing Policy', 'copyrightpolicy', 'Authors retain copyright; articles are published under CC BY 4.0.'),
+   ('Article Processing Charges (APCs) / Fees', 'ArticleProcessingCharges', 'No submission, review, publication or reader fees at any stage.'),
+   ('Repository Policy', 'RepositoryPolicy', 'Rights to deposit preprints, accepted manuscripts and published versions, with no embargo.'),
+   ('Archiving &amp; Preservation Policy', 'ArchivingPolicy', 'How published content is preserved for long-term access: enrolled in the PKP Preservation Network (deposits being activated), with a LOCKSS manifest and Crossref DOIs.')]),
+ ('editorial', 'Editorial process', 'How manuscripts are handled, reviewed and published', [
+   ('Editorial Board Governance Policy', 'edgovpolicy', 'Editorial roles, board composition, terms and editorial independence.'),
+   ('Peer Review Policy', 'peerreviewpolicy', 'Double-anonymous review by at least two independent reviewers, with target timelines.'),
+   ('Reviewer Guidelines', 'reviewerguidelines', 'What reviewers are asked to assess and how to report.'),
+   ('Section Policy', 'sectionpolicy', 'Article types the journal publishes and how each is reviewed.'),
+   ('Thematic Issue Policy', 'thematicissuepolicy', 'Proposal, guest editing and safeguards for special issues; up to one thematic issue a year.'),
+   ('Late &amp; Multiple Submission Policy', 'latesubpol', 'Handling of late submissions and multiple submissions by the same author.'),
+   ('Language Policy', 'languagepolicy', 'English-language publication and free language editing after acceptance.')]),
+ ('ethics', 'Publication ethics &amp; research integrity', 'Standards for authors, reviewers, editors and the publisher', [
+   ('Publication Ethics &amp; Malpractice Policy', 'publicationethicsmalpractice', 'Duties of authors, reviewers, editors and the publisher, following COPE guidance.'),
+   ('Research Ethics &amp; Informed Consent Policy', 'researchethics', 'Prospective ethics approval, informed consent and, for minors, parental consent with the child’s own assent.'),
+   ('Authorship &amp; Contributorship', 'AuthorshipContributorship', 'Authorship criteria, CRediT roles, ORCID and authorship changes.'),
+   ('Conflicts of Interest (COI) Statement Policy', 'conflicts', 'What must be declared and how conflicts are managed.'),
+   ('Submissions by Editors, Board Members and the Publisher', 'editorialsubmissions', 'How manuscripts authored by editors, board members and the publisher are handled independently.'),
+   ('Plagiarism &amp; Similarity Policy', 'plagiarismpolicy', 'Similarity screening and how overlap is assessed.'),
+   ('Generative AI Policy', 'generativeaip', 'Permitted and prohibited uses of AI tools and required disclosure.'),
+   ('Data Availability Statement Policy', 'dataavailability', 'Data sharing expectations and statement templates.'),
+   ('Handling Allegations of Misconduct Policy', 'handling', 'How allegations are investigated and resolved.'),
+   ('Corrections, Retractions &amp; Expressions of Concern Policy', 'corrections', 'Post-publication corrections and retractions.'),
+   ('Complaints &amp; Appeals Policy', 'complaintsappealspolicy', 'How to appeal an editorial decision or submit a complaint.')]),
+ ('commitments', 'International commitments', 'Initiatives and their current status', [
+   ('Ethical Research Involving Children (ERIC)', 'ethicalchildren', 'Signatory to the ERIC Charter, listed as “Pedagogical Perspective (Türkiye)”.'),
+   ('Declaration on Research Assessment (DORA)', 'decresassess', 'The journal endorses DORA’s principles of fair, content-based research assessment.'),
+   ('UN SDG Publishers Compact', 'sustainabledevgoals', 'PedPer Publishing has applied to join the Compact; the journal supports the SDGs, especially SDG 4.')]),
  ('operations', 'Website &amp; operations', 'Privacy, accessibility and commercial independence', [
-   ('Privacy Statement Policy', 'PrivacyStatementPolicy', 'How personal data is processed on the website, the OJS submission system and related services.'),
-   ('Advertising &amp; Sponsorship Policy', 'advertisingpolicy', 'The journal is non-profit and accepts no advertising or commercial sponsorship.'),
-   ('Accessibility Statement', 'accessibilitystatement', 'Commitment to making the website and published content accessible to all users, including persons with disabilities.')]),
+   ('Privacy Statement Policy', 'PrivacyStatementPolicy', 'How personal data are collected, used and protected.'),
+   ('Advertising &amp; Sponsorship Policy', 'advertisingpolicy', 'The journal’s position on advertising and sponsorship: it accepts none.'),
+   ('Accessibility Statement Policy', 'accessibilitystatement', 'Accessibility standards for the journal website.')]),
 ]
 total = sum(len(g[3]) for g in groups)
 toc = ''.join(f'<a href="#{gid}">{gt} <span style="color:var(--muted);font-weight:400">({len(items)})</span></a>' for gid, gt, _, items in groups)
@@ -789,12 +808,12 @@ for gid, gt, gd, items in groups:
     lis = ''.join(f'<a href="{J}{slug}" rel="noopener"><h3>{t}</h3><p>{d}</p></a>' for t, slug, d in items)
     gh += f'<div class="pgroup" id="{gid}"><div class="pgroup-head"><h2>{gt}</h2><span>{gd}</span></div><div class="plist">{lis}</div></div>'
 policies = page_hero('Policies', 'Publishing policies',
-    f'{total} publicly documented policies guide every stage of publishing at PedPer, in line with COPE guidelines and international best practice.') + f'''
+    f'{total} publicly documented policies and commitments guide every stage of publishing at PedPer, in line with COPE guidelines and international best practice.') + f'''
 <section class="sub-sec">
   <div class="wrap with-toc">
     <aside class="toc" aria-label="Policy groups"><div class="eyebrow" style="margin-bottom:8px">On this page</div>{toc}</aside>
     <div>
-      <p class="lead" style="margin-top:0;margin-bottom:12px">Each summary links to the full policy text on the Pedagogical Perspective website.</p>
+      <p class="lead" style="margin-top:0;margin-bottom:12px">Each summary links to the full policy text on the Pedagogical Perspective website, which is the authoritative version. Questions about these policies may be sent to <a href="mailto:editor@pedagogicalperspective.com">editor@pedagogicalperspective.com</a>.</p>
       {gh}
     </div>
   </div>
@@ -842,9 +861,11 @@ contact = f'''<section class="c-head">
             <option data-to="info">Publisher enquiry</option>
             <option data-to="info">Partnership</option>
             <option data-to="info">New journal proposal</option>
-            <option data-to="info">Indexing</option>
+            <option data-to="editor">Indexing</option>
             <option data-to="info">Submission support</option>
             <option data-to="editor">Editorial process / peer review</option>
+            <option data-to="editor">Appeal or complaint</option>
+            <option data-to="editor">Thematic issue proposal</option>
             <option data-to="info">Other</option>
           </select>
         </label>
@@ -869,9 +890,9 @@ contact = f'''<section class="c-head">
     {label('01', 'Who to contact')}
     <h2>Find the right channel</h2>
     <div class="people">
-      <div class="person"><div class="role">Publisher enquiries</div><h3>PedPer Publishing</h3><p>Partnerships, new journal proposals, indexing and general questions. Operated by Scitera Information Technologies Ltd., Giresun Technology Development Zone, Office Z12, Giresun.</p><p><a href="mailto:info@pedagogicalperspective.com">info@pedagogicalperspective.com</a><br><a href="tel:+904545022829">+90 454 502 28 29</a></p></div>
-      <div class="person"><div class="role">Editorial office</div><h3>Emrah Akman</h3><p>Editor-in-Chief, Ordu University. Editorial policy, peer review, ethics concerns and publication decisions.</p><p><a href="mailto:editor@pedagogicalperspective.com">editor@pedagogicalperspective.com</a><br><a href="tel:+904522265200">+90 452 226 52 00</a> (ext. 5591)</p></div>
-      <div class="person"><div class="role">Submission support</div><h3>Ceren Hatipoğlu</h3><p>Submission system, templates and forms, manuscript status and appeals (see the <a href="{J}complaintsappealspolicy" rel="noopener">Complaints &amp; Appeals Policy</a>).</p><p><a href="mailto:info@pedagogicalperspective.com">info@pedagogicalperspective.com</a><br><a href="tel:+904522265200">+90 452 226 52 00</a> (ext. 5542)</p></div>
+      <div class="person"><div class="role">Publisher enquiries</div><h3>PedPer Publishing</h3><p>Partnerships, new journal proposals and general questions about the publisher. A brand of Scitera Information Technologies Ltd., Giresun Technology Development Zone, Office Z12, Giresun.</p><p><a href="mailto:info@pedagogicalperspective.com">info@pedagogicalperspective.com</a><br><a href="tel:+904545022829">+90 454 502 28 29</a></p></div>
+      <div class="person"><div class="role">Editorial office</div><h3>Emrah Akman</h3><p>Editor-in-Chief, Ordu University. Editorial policy, peer review, ethics concerns, indexing enquiries, thematic issue proposals, appeals (within 30 days of a decision) and complaints.</p><p><a href="mailto:editor@pedagogicalperspective.com">editor@pedagogicalperspective.com</a><br><a href="tel:+904522265200">+90 452 226 52 00</a> (ext. 5591)</p></div>
+      <div class="person"><div class="role">Support contact</div><h3>Ceren Hatipoğlu, Ph.D.</h3><p>Editorial Secretary, Ordu University. Help with the submission system, templates and forms. For appeals and complaints, see the <a href="{J}complaintsappealspolicy" rel="noopener">Complaints &amp; Appeals Policy</a>.</p><p><a href="mailto:info@pedagogicalperspective.com">info@pedagogicalperspective.com</a><br><a href="tel:+904522265200">+90 452 226 52 00</a> (ext. 5542)</p></div>
     </div>
   </div>
 </section>
