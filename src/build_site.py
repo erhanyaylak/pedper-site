@@ -301,7 +301,7 @@ home = f'''<section class="hero">
       <div class="stat"><b>2022</b><span>Founded</span></div>
       <div class="stat"><b>12</b><span>Issues published</span></div>
       <div class="stat"><b>€0</b><span>APCs &amp; fees</span></div>
-      <div class="stat"><b>127</b><span>Articles published</span></div>
+      <div class="stat"><b>128</b><span>Articles published</span></div>
     </div>
     <p class="stats-note">Pedagogical Perspective · two regular issues every year since 2022, plus two conference special issues</p>
   </div>
@@ -349,7 +349,7 @@ home = f'''<section class="hero">
         <p>An international, open-access journal publishing English-language research and review articles in education. Pedagogical Perspective welcomes qualitative, quantitative, mixed-methods, theoretical and methodological studies that advance educational theory and practice and foster interdisciplinary and international dialogue.</p>
         <dl class="facts">
           <div><dt>Editor-in-Chief</dt><dd>Emrah Akman, Ordu University</dd></div>
-          <div><dt>Current issue</dt><dd><a href="{J}issue/view/13" rel="noopener">Vol. 5 No. 2 (2026)</a> · 13 articles from 7 countries</dd></div>
+          <div><dt>Current issue</dt><dd><a href="{J}issue/view/13" rel="noopener">Vol. 5 No. 2 (2026)</a> · 14 articles from 7 countries</dd></div>
         </dl>
         <div class="indexed"><span>Indexed in</span>ERIH PLUS · H. W. Wilson Education Full Text · EBSCO databases (Education Source, Academic Search, CEEAS, Türkiye Studies Source) · Türk Eğitim İndeksi · MIAR · Google Scholar · Crossref · OpenAlex · Dimensions · ROAD · Ulrichsweb</div>
         <div class="btns" style="margin-top:26px">
@@ -488,7 +488,7 @@ about = page_hero('About', 'About PedPer Publishing',
       <li><b>2023 · Volume 2</b><span>Issues 1 and 2 (June, December)</span></li>
       <li><b>2024 · Volume 3</b><span>Issues 1 and 2 (June, December); Special Issue: TSTT 2023 (March 2024)</span></li>
       <li><b>2025 · Volume 4</b><span>Issues 1 and 2 (March, October); Special Issue: TSTT 2025 (December); indexed in ERIH PLUS (June 2025)</span></li>
-      <li class="now"><b>2026 · Volume 5</b><span>Issues 1 and 2 (March, October) — the October issue brings 13 articles from 7 countries</span></li>
+      <li class="now"><b>2026 · Volume 5</b><span>Issues 1 and 2 (March, October) — the October issue brings 14 articles from 7 countries</span></li>
     </ol>
   </div>
 </section>
@@ -662,7 +662,7 @@ journals = page_hero('Journals', 'Pedagogical Perspective',
         {label('06', 'Issues')}
         <h2>Current &amp; recent issues</h2>
       </div>
-      <p class="lead" style="margin-top:0">The current issue (October 2026) presents 13 articles — 10 research articles, one review article and two conceptual articles — by scholars from China, Ethiopia, Nepal, Norway, Türkiye, the United States and Zambia.</p>
+      <p class="lead" style="margin-top:0">The current issue (October 2026) presents 14 articles — 11 research articles, one review article and two conceptual articles — by scholars from China, Ethiopia, Nepal, Norway, Türkiye, the United States and Zambia.</p>
     </div>
     <ul class="issues">{iss_html}</ul>
     <div class="more"><a class="link" href="{J}issue/archive" rel="noopener">Browse the full archive →</a></div>
